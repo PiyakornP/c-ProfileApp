@@ -1,0 +1,6 @@
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.card { border-radius: 8px; }
+.navbar-brand { font-weight: 600; }
+.form-label { font-weight: 500; }
+.img-thumbnail { max-width: 200px; }
+.validation-summary-errors { margin-bottom: 1rem; }
